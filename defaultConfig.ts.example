@@ -166,11 +166,19 @@ const defaultConfig: ConfigType = {
   },
   feedback: {
     enabled: true,
-    email: 'mobiili@fmi.fi',
-    subject: {
-      fi: 'Ilmatieteen laitoksen sää palaute',
-      sv: 'FMI väder respons',
-      en: 'FMI Weather feedback',
+    guideUrl: {
+      fi: 'https://www.example.com/guide.pdf',
+      sv: 'https://www.example.com/guide.pdf',
+      en: 'https://www.example.com/guide.pdf',
+    },
+    storeUrls: {
+      android: 'https://play.google.com/store/apps/details?id=com.example',
+      ios: 'https://apps.apple.com/app/id0000000000',
+    },
+    pqrsdfUrl: {
+      fi: 'https://www.example.com/form',
+      sv: 'https://www.example.com/form',
+      en: 'https://www.example.com/form',
     },
   },
   analytics: {

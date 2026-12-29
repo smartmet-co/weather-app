@@ -221,12 +221,15 @@ interface OnboardingWizard {
 
 interface Feedback {
   enabled: boolean;
-  email: string;
-  subject: {
+  guideUrl?: {
     [locale: string]: string;
   };
-  faqUrl?: {
+  pqrsdfUrl?: {
     [locale: string]: string;
+  };
+  storeUrls?: {
+    android?: string;
+    ios?: string;
   };
 }
 

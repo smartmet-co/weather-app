@@ -47,13 +47,13 @@ export const resetScreenMocks = () => {
   mockConfigGet.mockImplementation((key: string) => {
     if (key === 'feedback') {
       return {
-        email: 'feedback@example.test',
         enabled: true,
-        faqUrl: {
-          en: 'https://example.test/faq-en',
-          fi: 'https://example.test/faq-fi',
+        guideUrl: { en: 'https://example.test/guide-en' },
+        pqrsdfUrl: { en: 'https://example.test/pqrsdf-en' },
+        storeUrls: {
+          android: 'https://example.test/google-play',
+          ios: 'https://example.test/app-store',
         },
-        subject: { en: 'Feedback subject' },
       };
     }
     if (key === 'onboardingWizard') {

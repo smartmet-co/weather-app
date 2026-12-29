@@ -22,7 +22,7 @@ describe('Navigation', () => {
   const othersView = getByID('others_view');
   const termAndConditionsView = getByID('terms_and_conditions_view');
   const accessibilityView = getByID('accessibility_view');
-  const feedbackButton = getByID('feedback_button');
+  const feedbackView = getByID('feedback_view');
 
   beforeAll(async () => {
     await device.launchApp({
@@ -79,7 +79,7 @@ describe('Navigation', () => {
     // Feedback
     await expect(navFeedback).toExist();
     await navFeedback.tap();
-    await expect(feedbackButton).toBeVisible()
+    await expect(feedbackView).toBeVisible()
     await headerBack.tap();
   });
 });
